@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-KJkY8l8U.js";import{F as t}from"./utils-z-mPsC0a.js";import n from"./form-B0K7Yfnj.js";var r=t(),i=e();function a(e){let t=(0,r.c)(4),{schedule:a,childSchedules:o,locations:s}=e,c;return t[0]!==o||t[1]!==s||t[2]!==a?(c=(0,i.jsx)(n,{mode:`edit`,schedule:a,childSchedules:o,locations:s}),t[0]=o,t[1]=s,t[2]=a,t[3]=c):c=t[3],c}export{a as default};

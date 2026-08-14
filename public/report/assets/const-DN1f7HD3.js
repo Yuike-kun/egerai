@@ -1,0 +1,1 @@
+var e=[{value:`admin`,label:`Admin`},{value:`pegawai`,label:`Pegawai`},{value:`pemohon`,label:`Pemohon`}];export{e as t};

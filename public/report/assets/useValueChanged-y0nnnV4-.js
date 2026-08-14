@@ -1,0 +1,1 @@
+import{a as e,n as t}from"./jsx-runtime-KJkY8l8U.js";import{f as n,p as r}from"./utils-z-mPsC0a.js";var i=e(t(),1);function a(e,t){let a=i.useRef(e),o=r(t);n(()=>{a.current!==e&&o(a.current),a.current=e},[e,o])}export{a as t};
